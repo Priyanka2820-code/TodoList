@@ -89,7 +89,7 @@ const App = () => {
                             handleStatusSave(item.id);
                           }
                         }}
-                        onBlur={() => handleStatusSave(item.id)} // 👉 save on blur
+                        onBlur={() => handleStatusSave(item.id)}
                         autoFocus
                         className="status-input"
                       />
